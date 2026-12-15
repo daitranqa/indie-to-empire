@@ -1,0 +1,10 @@
+[
+  { "id": "perfectionist", "name": "Perfectionist", "description": "Rarely writes a bug. Rarely finishes on time.", "effects": { "pointsMult": 0.9, "bugsMult": 0.6 } },
+  { "id": "night_owl", "name": "Night Owl", "description": "Comes alive at 2 a.m. Thrives during crunch.", "effects": { "crunchPointsMult": 1.25, "crunchEnergyMult": 0.7 } },
+  { "id": "hype_machine", "name": "Hype Machine", "description": "Tells everyone about the game. Everyone listens.", "effects": { "launchFansMult": 1.3 } },
+  { "id": "lone_wolf", "name": "Lone Wolf", "description": "Brilliant alone. Headphones on in big teams.", "effects": { "soloPointsMult": 1.2, "largeTeamPointsMult": 0.85, "relationshipGainMult": 0.5 } },
+  { "id": "team_player", "name": "Team Player", "description": "Remembers everyone's birthday. Big teams click.", "effects": { "relationshipGainMult": 2.0, "largeTeamPointsMult": 1.1 } },
+  { "id": "caffeinated", "name": "Caffeinated", "description": "Runs on coffee. Tireless, slightly jittery.", "effects": { "energyDrainMult": 0.7, "bugsMult": 1.1 } },
+  { "id": "chaos_gremlin", "name": "Chaos Gremlin", "description": "Genius one day, disaster the next.", "effects": { "varianceMult": 2.5, "pointsMult": 1.05 } },
+  { "id": "mentor", "name": "Mentor", "description": "Teaches while working. Teammates level up faster.", "effects": { "teamXpMult": 1.25, "pointsMult": 0.95 } }
+]

@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "genres.schema.json",
+  "title": "Genres",
+  "description": "Example: {\"id\":\"puzzle\",\"name\":\"Puzzle\",\"profile\":{\"gameplay\":0.6,\"visuals\":0.2,\"story\":0.05,\"audio\":0.15},\"marketMult\":0.9,\"researchCost\":0,\"unlockYear\":1984}",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["id", "name", "profile", "marketMult", "researchCost", "unlockYear"],
+    "properties": {
+      "id": { "type": "string", "pattern": "^[a-z][a-z0-9_]*$" },
+      "name": { "type": "string", "minLength": 1, "maxLength": 24 },
+      "profile": {
+        "description": "Ideal focus shares and quality weights; must sum to 1.0.",
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["gameplay", "visuals", "story", "audio"],
+        "properties": {
+          "gameplay": { "type": "number", "minimum": 0, "maximum": 1 },
+          "visuals": { "type": "number", "minimum": 0, "maximum": 1 },
+          "story": { "type": "number", "minimum": 0, "maximum": 1 },
+          "audio": { "type": "number", "minimum": 0, "maximum": 1 }
+        }
+      },
+      "marketMult": { "type": "number", "exclusiveMinimum": 0 },
+      "researchCost": { "type": "integer", "minimum": 0, "description": "0 = unlocked from the start." },
+      "unlockYear": { "type": "integer", "minimum": 1980, "maximum": 2040 }
+    }
+  }
+}

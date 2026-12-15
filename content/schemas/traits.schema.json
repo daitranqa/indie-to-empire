@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "traits.schema.json",
+  "title": "Traits",
+  "description": "Example: {\"id\":\"perfectionist\",\"name\":\"Perfectionist\",\"description\":\"Fewer bugs, slower work.\",\"effects\":{\"pointsMult\":0.9,\"bugsMult\":0.6}}. Missing effect keys mean 1.0 (no change).",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["id", "name", "description", "effects"],
+    "properties": {
+      "id": { "type": "string", "pattern": "^[a-z][a-z0-9_]*$" },
+      "name": { "type": "string", "minLength": 1, "maxLength": 24 },
+      "description": { "type": "string", "minLength": 1, "maxLength": 90 },
+      "effects": {
+        "type": "object",
+        "additionalProperties": false,
+        "minProperties": 1,
+        "properties": {
+          "pointsMult": { "$ref": "#/$defs/mult" },
+          "bugsMult": { "$ref": "#/$defs/mult" },
+          "energyDrainMult": { "$ref": "#/$defs/mult" },
+          "crunchEnergyMult": { "$ref": "#/$defs/mult" },
+          "crunchPointsMult": { "$ref": "#/$defs/mult" },
+          "restMult": { "$ref": "#/$defs/mult" },
+          "relationshipGainMult": { "$ref": "#/$defs/mult" },
+          "teamXpMult": { "$ref": "#/$defs/mult" },
+          "soloPointsMult": { "$ref": "#/$defs/mult" },
+          "largeTeamPointsMult": { "$ref": "#/$defs/mult" },
+          "varianceMult": { "$ref": "#/$defs/mult" },
+          "launchFansMult": { "$ref": "#/$defs/mult" }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "mult": { "type": "number", "minimum": 0.1, "maximum": 5 }
+  }
+}

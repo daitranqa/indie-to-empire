@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "events.schema.json",
+  "title": "Development events",
+  "description": "Example: {\"id\":\"power_outage\",\"title\":\"Garage Power Outage\",\"body\":\"The lights die. Unsaved work is gone.\",\"phases\":[\"production\"],\"minYear\":1984,\"maxYear\":1995,\"weight\":1,\"actors\":0,\"choices\":[{\"label\":\"Buy a surge protector\",\"effects\":{\"money\":-200}},{\"label\":\"Gamble on a reboot\",\"gamble\":{\"chance\":0.5,\"success\":{},\"failure\":{\"gameplay\":-5}}}]}. Text may use {staff} and {staff2} for actors 1 and 2.",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["id", "title", "body", "phases", "minYear", "maxYear", "weight", "actors", "choices"],
+    "properties": {
+      "id": { "type": "string", "pattern": "^[a-z][a-z0-9_]*$" },
+      "title": { "type": "string", "minLength": 1, "maxLength": 40 },
+      "body": { "type": "string", "minLength": 1, "maxLength": 220 },
+      "phases": {
+        "type": "array",
+        "minItems": 1,
+        "uniqueItems": true,
+        "items": { "enum": ["prototype", "production", "polish"] }
+      },
+      "minYear": { "type": "integer", "minimum": 1980, "maximum": 2040 },
+      "maxYear": { "type": "integer", "minimum": 1980, "maximum": 2040 },
+      "weight": { "type": "number", "exclusiveMinimum": 0 },
+      "actors": { "type": "integer", "minimum": 0, "maximum": 2 },
+      "requiresTrait": { "type": "string", "description": "Trait id actor 1 must have." },
+      "choices": {
+        "type": "array",
+        "minItems": 2,
+        "maxItems": 3,
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["label"],
+          "properties": {
+            "label": { "type": "string", "minLength": 1, "maxLength": 48 },
+            "effects": { "$ref": "#/$defs/effects" },
+            "gamble": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["chance", "success", "failure"],
+              "properties": {
+                "chance": { "type": "number", "exclusiveMinimum": 0, "exclusiveMaximum": 1 },
+                "success": { "$ref": "#/$defs/effects" },
+                "failure": { "$ref": "#/$defs/effects" }
+              }
+            }
+          },
+          "oneOf": [
+            { "required": ["effects"], "not": { "required": ["gamble"] } },
+            { "required": ["gamble"], "not": { "required": ["effects"] } }
+          ]
+        }
+      }
+    }
+  },
+  "$defs": {
+    "effects": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "money": { "type": "integer" },
+        "bugs": { "type": "integer" },
+        "gameplay": { "type": "integer" },
+        "visuals": { "type": "integer" },
+        "story": { "type": "integer" },
+        "audio": { "type": "integer" },
+        "fans": { "type": "integer" },
+        "research": { "type": "integer" },
+        "teamEnergy": { "type": "integer" },
+        "delayDays": { "type": "integer", "minimum": 0 },
+        "actorsRelationship": { "type": "integer" },
+        "actorLoyalty": { "type": "integer" }
+      }
+    }
+  }
+}

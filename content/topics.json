@@ -1,0 +1,14 @@
+[
+  { "id": "space", "name": "Space", "goodWith": ["action", "simulation"], "badWith": ["sports"], "researchCost": 0, "unlockYear": 1984 },
+  { "id": "ninjas", "name": "Ninjas", "goodWith": ["action"], "badWith": ["simulation"], "researchCost": 0, "unlockYear": 1984 },
+  { "id": "pirates", "name": "Pirates", "goodWith": ["adventure"], "badWith": ["puzzle"], "researchCost": 0, "unlockYear": 1984 },
+  { "id": "robots", "name": "Robots", "goodWith": ["action", "puzzle"], "badWith": ["adventure"], "researchCost": 0, "unlockYear": 1984 },
+  { "id": "dungeons", "name": "Dungeons", "goodWith": ["rpg", "adventure"], "badWith": ["sports"], "researchCost": 0, "unlockYear": 1984 },
+  { "id": "farming", "name": "Farming", "goodWith": ["simulation"], "badWith": ["action"], "researchCost": 0, "unlockYear": 1984 },
+  { "id": "detectives", "name": "Detectives", "goodWith": ["adventure", "puzzle"], "badWith": ["sports"], "researchCost": 10, "unlockYear": 1984 },
+  { "id": "dinosaurs", "name": "Dinosaurs", "goodWith": ["action", "simulation"], "badWith": ["puzzle"], "researchCost": 10, "unlockYear": 1984 },
+  { "id": "racing", "name": "Racing", "goodWith": ["sports", "action"], "badWith": ["rpg"], "researchCost": 10, "unlockYear": 1984 },
+  { "id": "wizards", "name": "Wizards", "goodWith": ["rpg"], "badWith": ["sports", "simulation"], "researchCost": 15, "unlockYear": 1984 },
+  { "id": "cooking", "name": "Cooking", "goodWith": ["simulation", "puzzle"], "badWith": ["rpg"], "researchCost": 15, "unlockYear": 1985 },
+  { "id": "haunted_houses", "name": "Haunted Houses", "goodWith": ["adventure", "puzzle"], "badWith": ["sports"], "researchCost": 15, "unlockYear": 1985 }
+]

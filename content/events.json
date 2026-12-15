@@ -1,0 +1,93 @@
+[
+  {
+    "id": "cartridge_full", "title": "The Cartridge Is Full",
+    "body": "{staff} reports the game no longer fits on the cartridge. Something has to go.",
+    "phases": ["production"], "minYear": 1984, "maxYear": 1995, "weight": 1, "actors": 1,
+    "choices": [
+      { "label": "Cut the ending", "effects": { "story": -8, "bugs": -3 } },
+      { "label": "Squash the graphics", "effects": { "visuals": -6, "bugs": 2 } },
+      { "label": "Invent a new compression trick", "gamble": { "chance": 0.5, "success": { "gameplay": 4, "research": 5 }, "failure": { "bugs": 6 } } }
+    ]
+  },
+  {
+    "id": "wall_glitch", "title": "Walk-Through-Walls Glitch",
+    "body": "A bug lets the hero walk through walls. The testers refuse to stop doing it.",
+    "phases": ["production", "polish"], "minYear": 1984, "maxYear": 2040, "weight": 1, "actors": 0,
+    "choices": [
+      { "label": "Fix it properly", "effects": { "bugs": -3, "delayDays": 3 } },
+      { "label": "Call it a secret feature", "effects": { "gameplay": 8, "bugs": 3 } }
+    ]
+  },
+  {
+    "id": "pizza_summit", "title": "Midnight Pizza Summit",
+    "body": "{staff} proposes an all-night design jam. Pizza is involved. Sleep is not.",
+    "phases": ["prototype", "production"], "minYear": 1984, "maxYear": 2040, "weight": 1, "actors": 1,
+    "choices": [
+      { "label": "Order the extra large", "effects": { "money": -300, "gameplay": 6, "story": 4, "teamEnergy": -10 } },
+      { "label": "Everyone go home", "effects": { "teamEnergy": 10 } }
+    ]
+  },
+  {
+    "id": "arcade_test", "title": "The Arcade Owner Calls",
+    "body": "A local arcade owner will put your prototype in front of real players. He keeps the high score table forever.",
+    "phases": ["prototype"], "minYear": 1984, "maxYear": 1992, "weight": 1, "actors": 0,
+    "choices": [
+      { "label": "Deal!", "effects": { "fans": 40, "gameplay": 4, "bugs": 2 } },
+      { "label": "Keep it secret", "effects": {} }
+    ]
+  },
+  {
+    "id": "coffee_backup", "title": "Floppy Disk Disaster",
+    "body": "{staff} spilled coffee on the only backup disk. The disk smells great. It does not work.",
+    "phases": ["production"], "minYear": 1984, "maxYear": 1995, "weight": 1, "actors": 1,
+    "choices": [
+      { "label": "Rewrite it from memory", "effects": { "delayDays": 5, "gameplay": 4 } },
+      { "label": "Try the hair dryer", "gamble": { "chance": 0.4, "success": {}, "failure": { "gameplay": -10, "visuals": -6, "bugs": 5 } } }
+    ]
+  },
+  {
+    "id": "garage_synth", "title": "Garage Sale Synthesizer",
+    "body": "{staff} found a used synthesizer at a garage sale. It only plays dramatic chords.",
+    "phases": ["production"], "minYear": 1984, "maxYear": 1995, "weight": 1, "actors": 1,
+    "choices": [
+      { "label": "Buy it", "effects": { "money": -800, "audio": 12 } },
+      { "label": "Hum the soundtrack instead", "effects": { "audio": 3, "actorLoyalty": -5 } }
+    ]
+  },
+  {
+    "id": "mustache_debate", "title": "Creative Differences",
+    "body": "{staff} and {staff2} cannot agree whether the hero should have a mustache. Work has stopped.",
+    "phases": ["prototype", "production"], "minYear": 1984, "maxYear": 2040, "weight": 1, "actors": 2,
+    "choices": [
+      { "label": "Mustache. Final answer.", "effects": { "visuals": 3, "actorsRelationship": -15 } },
+      { "label": "Compromise: half a mustache", "effects": { "visuals": 5, "story": 2, "actorsRelationship": 5 } }
+    ]
+  },
+  {
+    "id": "magazine_preview", "title": "Magazine Preview",
+    "body": "Pixel Monthly wants exclusive screenshots. Their art director asks for \"more sparkle\".",
+    "phases": ["polish"], "minYear": 1984, "maxYear": 2000, "weight": 1, "actors": 0,
+    "choices": [
+      { "label": "Add sparkle everywhere", "effects": { "visuals": 6, "bugs": 2, "fans": 60 } },
+      { "label": "Send them as they are", "effects": { "fans": 20 } }
+    ]
+  },
+  {
+    "id": "pixel_perfect", "title": "Not One Pixel Out of Place",
+    "body": "{staff} refuses to ship until every pixel is aligned. Every single one.",
+    "phases": ["polish"], "minYear": 1984, "maxYear": 2040, "weight": 1.5, "actors": 1, "requiresTrait": "perfectionist",
+    "choices": [
+      { "label": "Give them one more week", "effects": { "delayDays": 7, "bugs": -8, "visuals": 4 } },
+      { "label": "Ship it, it's fine", "effects": { "actorLoyalty": -15 } }
+    ]
+  },
+  {
+    "id": "power_outage", "title": "Garage Power Outage",
+    "body": "The neighbor's brand-new microwave tripped the breaker. Unsaved work is gone.",
+    "phases": ["prototype", "production"], "minYear": 1984, "maxYear": 1990, "weight": 1, "actors": 0,
+    "choices": [
+      { "label": "Buy a surge protector", "effects": { "money": -200, "gameplay": -3 } },
+      { "label": "Blame the microwave", "effects": { "gameplay": -5, "teamEnergy": 5 } }
+    ]
+  }
+]

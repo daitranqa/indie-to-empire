@@ -1,0 +1,115 @@
+{
+  "time": {
+    "startYear": 1984,
+    "daysPerMonth": 30,
+    "monthsPerYear": 12,
+    "daysPerWeek": 7
+  },
+  "economy": {
+    "startingMoney": 30000,
+    "payrollIntervalDays": 30,
+    "bankruptcyConsecutivePayrolls": 3
+  },
+  "staff": {
+    "skillMin": 0,
+    "skillMax": 100,
+    "skillToStat": {
+      "gameplay": { "code": 0.5, "design": 0.5 },
+      "visuals": { "art": 0.8, "code": 0.2 },
+      "story": { "writing": 0.7, "design": 0.3 },
+      "audio": { "sound": 1.0 }
+    },
+    "pointsPerSkillPerDay": 0.05,
+    "dailyVariance": 0.2,
+    "soloTeamMax": 2,
+    "largeTeamMin": 4,
+    "maxStaffGarage": 4,
+    "bugsPerDayBase": 0.25,
+    "bugsCodeReduction": 0.005,
+    "bugFixPerDayBase": 0.3,
+    "bugFixPerCode": 0.01,
+    "xpPerDay": 1,
+    "xpPerLevel": 60,
+    "levelUpSkillPoints": 4,
+    "roleSkillBias": 0.6,
+    "energy": {
+      "max": 100,
+      "drainPerDay": 0.6,
+      "crunchDrainMult": 3.0,
+      "restPerDay": 4.0,
+      "burnoutDays": 14,
+      "lowEnergyFactorMin": 0.5
+    },
+    "loyalty": { "start": 50, "min": 0, "max": 100 },
+    "relationship": {
+      "min": -100,
+      "max": 100,
+      "gainPerDayTogether": 0.5,
+      "clashChancePerDay": 0.01,
+      "clashAmount": -15,
+      "effect": 0.2
+    },
+    "dream": {
+      "satisfiedLoyalty": 30,
+      "patienceDays": 360,
+      "quitChancePerDayAfterPatience": 0.01,
+      "dreamProjectPointsMult": 1.15
+    },
+    "hiring": {
+      "candidatesPerRefresh": 3,
+      "refreshCost": 1000,
+      "candidateSkillMin": 10,
+      "candidateSkillMax": 35,
+      "primarySkillBonus": 15,
+      "secondTraitChance": 0.3,
+      "dreamChance": 0.5,
+      "salaryBase": 800,
+      "salaryPerAvgSkill": 40,
+      "hireFeeMonths": 1
+    }
+  },
+  "project": {
+    "scales": {
+      "small": { "durationDays": 90, "budget": 5000, "expectedPoints": 400, "price": 20, "marketMult": 1.0, "bugTolerance": 30, "minTeam": 1 },
+      "medium": { "durationDays": 150, "budget": 20000, "expectedPoints": 1000, "price": 30, "marketMult": 2.5, "bugTolerance": 70, "minTeam": 3 }
+    },
+    "phases": { "prototype": 0.2, "production": 0.6, "polish": 0.2 },
+    "focusStep": 10,
+    "extendPolishDays": 10,
+    "crunch": { "pointsMult": 1.3, "bugsMult": 1.5 },
+    "researchPointsPerDayPerStaff": 0.2
+  },
+  "release": {
+    "difficultyPerYear": 0.06,
+    "combo": { "great": 1.25, "neutral": 1.0, "bad": 0.75 },
+    "focusMatch": { "min": 0.85, "max": 1.15 },
+    "bugPenaltyMax": 0.5,
+    "repeatWindow": 2,
+    "repeatPenalty": 0.85,
+    "qualityCap": 1.2,
+    "reviewScale": 10,
+    "critics": {
+      "tastes": ["gameplay", "visuals", "story", "audio"],
+      "tasteWeight": 0.8,
+      "noise": 0.08
+    }
+  },
+  "sales": {
+    "marketBaseUnits": 800,
+    "fanBuyRate": 0.3,
+    "reviewExponent": 2.0,
+    "weeklyDecay": 0.82,
+    "weeksOnMarketMax": 20,
+    "minWeeklyUnits": 50,
+    "fanGainPerUnit": 0.2,
+    "fanGainReviewThreshold": 6
+  },
+  "events": {
+    "chancePerDay": 0.02,
+    "maxPerProject": 3
+  },
+  "ads": {
+    "launchBoostMult": 2.0,
+    "energyRestoreCooldownDays": 30
+  }
+}

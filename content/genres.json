@@ -1,0 +1,8 @@
+[
+  { "id": "action", "name": "Action", "profile": { "gameplay": 0.5, "visuals": 0.3, "story": 0.05, "audio": 0.15 }, "marketMult": 1.2, "researchCost": 0, "unlockYear": 1984 },
+  { "id": "puzzle", "name": "Puzzle", "profile": { "gameplay": 0.6, "visuals": 0.2, "story": 0.05, "audio": 0.15 }, "marketMult": 0.9, "researchCost": 0, "unlockYear": 1984 },
+  { "id": "adventure", "name": "Adventure", "profile": { "gameplay": 0.2, "visuals": 0.3, "story": 0.4, "audio": 0.1 }, "marketMult": 1.0, "researchCost": 0, "unlockYear": 1984 },
+  { "id": "sports", "name": "Sports", "profile": { "gameplay": 0.5, "visuals": 0.3, "story": 0.0, "audio": 0.2 }, "marketMult": 1.1, "researchCost": 15, "unlockYear": 1984 },
+  { "id": "rpg", "name": "RPG", "profile": { "gameplay": 0.3, "visuals": 0.2, "story": 0.4, "audio": 0.1 }, "marketMult": 1.0, "researchCost": 20, "unlockYear": 1984 },
+  { "id": "simulation", "name": "Simulation", "profile": { "gameplay": 0.6, "visuals": 0.2, "story": 0.1, "audio": 0.1 }, "marketMult": 0.8, "researchCost": 25, "unlockYear": 1985 }
+]

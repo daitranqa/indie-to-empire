@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "topics.schema.json",
+  "title": "Topics",
+  "description": "Example: {\"id\":\"space\",\"name\":\"Space\",\"goodWith\":[\"action\",\"simulation\"],\"badWith\":[\"sports\"],\"researchCost\":0,\"unlockYear\":1984}",
+  "type": "array",
+  "minItems": 1,
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["id", "name", "goodWith", "badWith", "researchCost", "unlockYear"],
+    "properties": {
+      "id": { "type": "string", "pattern": "^[a-z][a-z0-9_]*$" },
+      "name": { "type": "string", "minLength": 1, "maxLength": 24 },
+      "goodWith": { "type": "array", "items": { "type": "string" }, "uniqueItems": true, "description": "Genre ids that make a great combo." },
+      "badWith": { "type": "array", "items": { "type": "string" }, "uniqueItems": true, "description": "Genre ids that make a bad combo." },
+      "researchCost": { "type": "integer", "minimum": 0 },
+      "unlockYear": { "type": "integer", "minimum": 1980, "maximum": 2040 }
+    }
+  }
+}

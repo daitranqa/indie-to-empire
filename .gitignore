@@ -1,0 +1,40 @@
+# Unity (project lives in game/)
+game/[Ll]ibrary/
+game/[Tt]emp/
+game/[Oo]bj/
+game/[Bb]uild/
+game/[Bb]uilds/
+game/[Ll]ogs/
+game/[Uu]ser[Ss]ettings/
+game/[Mm]emoryCaptures/
+game/[Rr]ecordings/
+game/.vs/
+game/.idea/
+game/*.csproj
+game/*.sln
+game/*.user
+game/*.apk
+game/*.aab
+game/*.unitypackage
+game/crashlytics-build.properties
+
+# .NET test project for the sim
+sim/Tests~/bin/
+sim/Tests~/obj/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Secrets — never commit
+*.keystore
+*.jks
+*.p12
+*.mobileprovision
+google-services.json
+GoogleService-Info.plist
+.env
+
+# Claude Code local-only settings
+.claude/settings.local.json
