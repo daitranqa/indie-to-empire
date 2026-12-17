@@ -3,7 +3,8 @@
     "startYear": 1984,
     "daysPerMonth": 30,
     "monthsPerYear": 12,
-    "daysPerWeek": 7
+    "daysPerWeek": 7,
+    "secondsPerDay": 2
   },
   "economy": {
     "startingMoney": 30000,
@@ -38,6 +39,7 @@
       "crunchDrainMult": 3.0,
       "restPerDay": 4.0,
       "burnoutDays": 14,
+      "burnoutLoyaltyLoss": 10,
       "lowEnergyFactorMin": 0.5
     },
     "loyalty": { "start": 50, "min": 0, "max": 100 },
@@ -56,6 +58,7 @@
       "dreamProjectPointsMult": 1.15
     },
     "hiring": {
+      "foundersAtStart": 2,
       "candidatesPerRefresh": 3,
       "refreshCost": 1000,
       "candidateSkillMin": 10,

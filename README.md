@@ -38,3 +38,10 @@ Kế hoạch đầy đủ: bản gốc là Claude Doc "Kế hoạch tổng thể
 - Chỉ gọi `game-designer` (chạy Opus) khi cần quyết định thiết kế lớn.
 - Gõ `/usage` để xem phần nào tốn nhiều nhất.
 - Khi hết lượt trong khung 5 giờ, chuyển sang việc của bạn: chơi thử, gom ảnh tham khảo, duyệt spec.
+
+
+## Chạy test lõi mô phỏng
+
+Cần .NET 8 SDK (ví dụ `brew install --cask dotnet-sdk`), rồi chạy `tools/test-sim.sh`. Chạy mô phỏng hàng loạt để cân bằng: `tools/balance.sh`.
+
+Phần Unity (thư mục `game/`) đã được gỡ khỏi repo ngày 2026-12-17; lõi mô phỏng vẫn là một Unity package dùng lại được khi quay lại làm client.

@@ -37,7 +37,7 @@ The player wins by building a team whose quirks fit together, not just by hiring
 ### Energy and burnout
 11. Assigned staff lose `staff.energy.drainPerDay × traitEnergyDrain` per day; while crunching multiply by `staff.energy.crunchDrainMult × traitCrunchEnergy`.
 12. Unassigned staff regain `staff.energy.restPerDay × traitRest` per day, up to max.
-13. At energy 0 the staff burns out: removed from the project, unavailable for `staff.energy.burnoutDays`, then returns with energy = max / 2. Loyalty −10.
+13. At energy 0 the staff burns out: removed from the project, unavailable for `staff.energy.burnoutDays`, then returns with energy = max / 2. Loyalty −= `staff.energy.burnoutLoyaltyLoss`.
 
 ### Experience
 14. Assigned staff gain `staff.xpPerDay` xp per day (× `teamXpMult` of each *other* teammate with a mentor-type trait).
@@ -62,6 +62,7 @@ The player wins by building a team whose quirks fit together, not just by hiring
     dream = random unlocked genre with chance `staff.hiring.dreamChance`.
 24. `salary = staff.hiring.salaryBase + staff.hiring.salaryPerAvgSkill × average skill`, rounded to 10. Hiring costs `staff.hiring.hireFeeMonths × salary`.
 25. Team size is limited by the office: garage = `staff.maxStaffGarage`.
+26. A new campaign starts with `staff.hiring.foundersAtStart` founders, generated like candidates but hired without a fee.
 
 ## Data
 - Reads `content/traits.json`, `content/genres.json` (dreams), `content/balance.json` → `staff.*`, `economy.payrollIntervalDays`.

@@ -5,13 +5,13 @@ The producer keeps this file current. One task = one session.
 
 ## Milestone 0 — Pre-production (month 1)
 
-- [ ] **P0-01 · you · Set up the machine**
+- [ ] **P0-01 · you · Set up the machine** — Unity uninstalled 2026-12-17; redo when client work resumes
   - Install Git, Unity Hub + Unity 6 LTS (with Android Build Support), .NET SDK 8, Claude Code.
   - In Unity Hub create a new project from the "Universal 2D" template, named `game`, inside this repo folder.
   - `git init`, first commit.
   - Done when: Unity opens `game/`, `dotnet --version` works, Claude Code starts in the repo root.
 
-- [~] **P0-02 · sim-programmer · Sim package skeleton** — code written (Pcg32, GameClock, 14 tests); still to do: run `tools/test-sim.sh` after .NET is installed, add the manifest line once `game/` exists
+- [x] **P0-02 · sim-programmer · Sim package skeleton** — linked, compiles in Unity, tests pass
   - Create `sim/package.json` (name `com.indietoempire.sim`), `sim/Runtime/IndieToEmpire.Sim.asmdef` (noEngineReferences: true),
     `sim/Tests~/IndieToEmpire.Sim.Tests.csproj` (NUnit, compiles `../Runtime/**/*.cs`), and a seeded RNG + tick clock with tests.
   - Add `"com.indietoempire.sim": "file:../../sim"` to `game/Packages/manifest.json`.
@@ -29,7 +29,7 @@ The producer keeps this file current. One task = one session.
 - [x] **P0-05 · content-writer · Prototype content** — validated with `tools/validate-content.py`
   - 6 genres, 12 topics, 8 traits, 10 events (1980s era only), validating against P0-04 schemas.
 
-- [ ] **P0-06 · client-programmer · Isometric office scene**
+- [ ] **P0-06 · client-programmer · Isometric office scene** — first prototype removed 2026-12-17 (scripts archived outside the repo)
   - Isometric Tilemap 64x32, Pixel Perfect Camera, integer zoom 2x–4x, pan + pinch. Placeholder floor/wall/desk tiles.
   - Done when: runs in the Editor and as an Android APK on the owner's phone, crisp pixels at every zoom.
 
@@ -44,8 +44,8 @@ The producer keeps this file current. One task = one session.
 
 ## Milestone 1 — Prototype (months 2–3), goal: "is it fun?"
 
-- [ ] **PR-01 · sim-programmer** · Staff + game project + release + sales loop, playable headless.
-- [ ] **PR-02 · sim-programmer** · Batch runner CLI for the balancer (N seeds, scripted strategies, aggregate output).
+- [x] **PR-01 · sim-programmer** · Staff + game project + release + sales loop, playable headless. — 54/54 tests pass
+- [~] **PR-02 · sim-programmer** · Batch runner CLI for the balancer (N seeds, scripted strategies, aggregate output). — `sim/Tools~/BatchRunner` + `tools/balance.sh`; waiting for first run
 - [ ] **PR-03 · economy-balancer** · First balance report.
 - [ ] **PR-04 · client-programmer** · Office shows staff working; basic panels: hire, new game, release, results.
 - [ ] **PR-05 · client-programmer** · End-to-end loop playable on Android APK.

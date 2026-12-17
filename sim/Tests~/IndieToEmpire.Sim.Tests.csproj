@@ -7,6 +7,8 @@
     <Nullable>disable</Nullable>
     <ImplicitUsings>disable</ImplicitUsings>
     <IsPackable>false</IsPackable>
+    <!-- Run on a newer .NET runtime too (e.g. the SDK bundled with Unity). -->
+    <RollForward>Major</RollForward>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
   </PropertyGroup>
 

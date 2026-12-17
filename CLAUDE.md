@@ -22,7 +22,7 @@ content/schemas/     JSON schemas for every content file
 sim/                 pure C# simulation core, a Unity local package (no UnityEngine references)
 sim/Runtime/         simulation code + IndieToEmpire.Sim.asmdef (noEngineReferences: true)
 sim/Tests~/          .NET test project (NUnit); Unity ignores folders ending in ~
-game/                Unity 6 LTS project (2D URP). References sim via Packages/manifest.json "file:../../sim"
+game/                (removed 2026-12-17) future Unity 6 project; references sim via "file:../../sim"
 tools/               scripts with short, agent-friendly output
 ```
 
@@ -38,8 +38,12 @@ tools/               scripts with short, agent-friendly output
 ## Commands
 - Sim tests: `tools/test-sim.sh` (prints only failures and the summary). Never run raw `dotnet test` with full output.
 - Unity log errors: `tools/unity-errors.sh <path-to-log>` (prints unique errors only).
+- Link the sim package into a Unity project in `game/` (when the client is rebuilt): `python3 tools/link-sim.py`.
+- Unity compile errors: `tools/unity-errors.sh game/Logs/Editor.log`.
+- Balance batch run: `tools/balance.sh [runs] [years]` → `docs/balance/latest-run.md` (bots play many campaigns).
 - Content check: `python3 tools/validate-content.py` after every change in `content/` (schemas + cross-references).
 - Windows: run scripts from Git Bash.
+
 
 ## How we work
 - One task per session. Start by reading the task in `docs/backlog.md`, then only the files it names.
